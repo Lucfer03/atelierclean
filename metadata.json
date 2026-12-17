@@ -1,0 +1,6 @@
+{
+  "name": "AtelierClean Media Studio",
+  "description": "Advanced PNG chunk & SVG sanitizer, authentic creative-suite metadata injector, and visual humanization workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
